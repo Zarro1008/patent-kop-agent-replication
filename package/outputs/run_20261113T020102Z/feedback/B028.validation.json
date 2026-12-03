@@ -1,0 +1,38 @@
+{
+  "event_id": "B028",
+  "checker_role": "deterministic structure, provenance, hash, and exact-quote verification only; no semantic adjudication",
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "evidence 1: PDF quote requires task excerpt or external extractor; not text-checked",
+    "evidence 2: PDF quote requires task excerpt or external extractor; not text-checked",
+    "evidence 3: PDF quote requires task excerpt or external extractor; not text-checked"
+  ],
+  "evidence_checks": [
+    {
+      "index": 1,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 73, printed page 72, Patent searches/prompts, Method 2",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "index": 2,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 83, printed page 82, A.5 Prompts opening paragraph",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "index": 3,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 86, printed page 85, Concept_90–Concept_97",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    }
+  ],
+  "draft_path": "drafts/B028.json",
+  "draft_sha256": "c3a1f144712bd81d6d60855efbce54245e07e9d63a45527352a3e6480b9cee38",
+  "rules_sha256": "886ae917d96ed2d7a16432573edcb00822daa1c4c26322104ca5d93de7afe150",
+  "checked_utc": "2026-11-13T03:02:16.456066Z"
+}

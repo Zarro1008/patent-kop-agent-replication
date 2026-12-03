@@ -1,0 +1,80 @@
+{
+  "event_id": "B028",
+  "event_type": "FLOW",
+  "task_context": "判斷約一百個 GenAI 概念與應用領域提示詞用於高召回專利檢索的活動是否屬核心 KOP。",
+  "selected_parts": [
+    "M011 PDF index 73 的 Method 2",
+    "M011 PDF index 83–86 的 A.5 Prompts 與 Concept_1–Concept_97"
+  ],
+  "alternatives": [
+    {
+      "option": "INCLUDE",
+      "selected": true,
+      "reason": "研究者選擇並明列 GenAI 技術與應用概念，將其組成第二階段高召回檢索提示詞；這是可追溯的概念檢索設計與目標語料界定。"
+    },
+    {
+      "option": "EXCLUDE",
+      "selected": false,
+      "reason": "若片段只描述 AI 演算法自動檢索而未揭示人工選擇的概念集合，才會較接近純自動語意處理；本片段另提供完整提示詞清單。"
+    },
+    {
+      "option": "BOUNDARY",
+      "selected": false,
+      "reason": "提示詞沒有被明稱為正式詞彙表或分類法，因此不主張 KOP-KOS 或 KOP-CLS；但其概念選擇與檢索框架已有充分直接證據。"
+    }
+  ],
+  "decision": "INCLUDE",
+  "reason": "原文不只說明使用 AI 搜尋，而是揭示近百個經選擇的 GenAI 技術與應用概念，並明確說這些 prompts 是第二階段、用於高召回專利檢索。該活動實質涉及概念與專指度選擇（KOP-CON），並以概念集合界定待召回的專利語料範圍（KOP-COR），適用多路召回節點 P2。",
+  "rules_applied": [
+    "KOP-CON：選擇概念、同義表述與專指度",
+    "KOP-COR：界定納入檢索的語料範圍",
+    "P2：多路召回（包含 prompt）",
+    "不因使用 AI 搜尋演算法而把自動輸出本身計為核心 KOP"
+  ],
+  "candidate_codes": ["KOP-CON", "KOP-COR"],
+  "process_nodes": ["P2"],
+  "evidence": [
+    {
+      "result_id": "local-ef1123e6-cc24-4563-bc1c-aea299dfb078",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 73, printed page 72, Patent searches/prompts, Method 2",
+      "quote": "About one hundred prompts for various concepts of GenAI and its use, by using EconSight’s advanced AI search algorithms.",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "result_id": "local-ef1123e6-cc24-4563-bc1c-aea299dfb078",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 83, printed page 82, A.5 Prompts opening paragraph",
+      "quote": "Almost 100 prompts for various concepts of GenAI and GenAI application areas were used in EconSight’s advanced AI search algorithms to help retrieve GenAI patents with high recall.",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "result_id": "local-ef1123e6-cc24-4563-bc1c-aea299dfb078",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 86, printed page 85, Concept_90–Concept_97",
+      "quote": "Concept_95 = \"Generative AI, generative artificial intelligence with large language models (LLMs).\"",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    }
+  ],
+  "actual_kop_actions": [
+    {
+      "code": "KOP-COR",
+      "action": "把判斷範圍限定為 Method 2 與 A.5 的提示詞集合，不混入 BERT 精煉或其他搜索式。"
+    },
+    {
+      "code": "KOP-SUB",
+      "action": "區分人工可追溯的概念提示詞設計與 AI 搜尋演算法的自動執行。"
+    },
+    {
+      "code": "KOP-PRV",
+      "action": "保存提示詞首段、清單末段、頁碼、呼叫 ID 與材料 SHA-256。"
+    }
+  ],
+  "limitations": [
+    "材料未說明每個 prompt 的制定者、選詞程序或版本控制。",
+    "提示詞清單不等同正式 KOS，因此未編碼 KOP-KOS。"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "run_id": "run_20261113T020102Z",
+  "verified_utc": "2026-11-13T03:25:49.762661Z",
+  "checks": {
+    "result_count_29": true,
+    "flow_count_14": true,
+    "patent_count_15": true,
+    "feedback_count_29": true,
+    "action_count_29": true,
+    "audit_event_count_29": true,
+    "formal_research_claim_false": true,
+    "sealed_results_unchanged": true,
+    "package_inputs_unchanged": true
+  },
+  "errors": [],
+  "candidate_decision_counts": {
+    "INCLUDE": 22,
+    "EXCLUDE": 7
+  },
+  "event_type_counts": {
+    "PATENT": 15,
+    "FLOW": 14
+  },
+  "audit_status_counts": {
+    "AG-T1": {
+      "EVIDENCED": 29
+    },
+    "AG-T2": {
+      "EVIDENCED": 29
+    },
+    "AG-T3": {
+      "EVIDENCED": 29
+    },
+    "AG-T4": {
+      "EVIDENCED": 29
+    },
+    "AG-T5": {
+      "EVIDENCED": 29
+    },
+    "KOP_data_sufficiency": {
+      "EVIDENCED": 29
+    }
+  },
+  "limitations": [
+    "未取得任何舊答案、研究者基準答案或結果分布，故未作正確率或一致性比較。",
+    "deterministic checker 不作語意裁決；PATENT 候選僅依包內投影欄位，FLOW 候選僅依指定報告片段。",
+    "平台 call ID 與 parent response ID 未提供，均記為 null；僅保存本地 call ID。",
+    "session/public_messages.json 僅含執行初期明確複製的公開進度訊息，平台未提供可匯出的完整對話逐字稿。"
+  ],
+  "formal_research_claim": false
+}

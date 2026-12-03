@@ -1,0 +1,11 @@
+{
+  "event_id": "B002",
+  "feedback_received_utc": "2026-11-13T02:27:49.383983Z",
+  "followup_issued_utc": "2026-11-13T02:27:57.903317Z",
+  "action": "submit",
+  "reason": "結構與雜湊檢核有效；檢核器無法直接解析 PDF 而提出兩項警告，但先前獨立 read_flow_pdf 完整回傳已在 PDF index 72 顯示兩段逐字引文，故維持並提交。",
+  "feedback_sha256": "0579fda80b04aa7074922236df34a0ba6471a194c511b688018ea3a1a8e737a2",
+  "result_path": "results/B002.json",
+  "result_sha256": "667932d9772a03d0789ba34ab52329349f234476aaa38be3b1722b56969c9d90",
+  "status": "committed"
+}

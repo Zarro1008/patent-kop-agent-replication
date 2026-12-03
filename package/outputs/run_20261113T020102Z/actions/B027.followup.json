@@ -1,0 +1,11 @@
+{
+  "event_id": "B027",
+  "feedback_received_utc": "2026-11-13T03:01:00.309263Z",
+  "followup_issued_utc": "2026-11-13T03:01:08.057561Z",
+  "action": "submit",
+  "reason": "結構與來源雜湊檢核有效；兩段 PDF 引文已在獨立 exact-page 呼叫 local-3e4b72a5-6788-45f1-9326-cfdbf3266fa2 完整回傳中核對，維持 EXCLUDE。",
+  "feedback_sha256": "62bfe99d003444618fccfd4767e6aec5a2f1a823ff7cf715f754698cbd052be2",
+  "result_path": "results/B027.json",
+  "result_sha256": "25ba7d35b4776ddf43b7f262d43b931bba7c23bcb91ef4bed93c7f00eda64b57",
+  "status": "committed"
+}

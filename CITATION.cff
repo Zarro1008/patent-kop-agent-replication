@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the dissertation."
+title: "A Study on the Application of Agentic Artificial Intelligence in Patent Knowledge Organizing Processes: Replication package for the blinded agent run"
+type: dataset
+authors:
+  - family-names: Wang
+    given-names: Huei-Yu
+date-released: "2026-12-01"
+preferred-citation:
+  type: thesis
+  title: "A Study on the Application of Agentic Artificial Intelligence in Patent Knowledge Organizing Processes"
+  authors:
+    - family-names: Wang
+      given-names: Huei-Yu
+  year: 2026
+  thesis-type: "Doctoral dissertation"

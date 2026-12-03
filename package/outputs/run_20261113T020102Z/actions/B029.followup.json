@@ -1,0 +1,11 @@
+{
+  "event_id": "B029",
+  "feedback_received_utc": "2026-11-13T03:03:31.039948Z",
+  "followup_issued_utc": "2026-11-13T03:03:38.632698Z",
+  "action": "submit",
+  "reason": "結構、來源與雜湊檢核有效；三段 PDF 引文已由 exact-page 呼叫 local-34bda8ef-c0f6-41af-8dc4-12fb5a8a757b 核對，維持 INCLUDE（KOP-NRM、KOP-REL；P1、P5）。",
+  "feedback_sha256": "acdb816e072640073bfbf2a5e904470f18c7a671a69c1d806d709c453d097b24",
+  "result_path": "results/B029.json",
+  "result_sha256": "bfd071a790947f03776d1323ba42153efba59459c356336681c0a8d64c4b5aff",
+  "status": "committed"
+}

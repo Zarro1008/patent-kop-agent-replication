@@ -1,0 +1,27 @@
+{
+  "event_id": "B024",
+  "checker_role": "deterministic structure, provenance, hash, and exact-quote verification only; no semantic adjudication",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "evidence_checks": [
+    {
+      "index": 1,
+      "source_path": "materials/M010.json",
+      "locator": "claims[0]，獨立權利項 1",
+      "quote_exact_match": true,
+      "source_sha256": "532dd872c5f3f8b80bd046a8117d95943a9a3995fea0043db76a36168c34f70d"
+    },
+    {
+      "index": 2,
+      "source_path": "materials/M010.json",
+      "locator": "claims[0]，獨立權利項 1，candidate object",
+      "quote_exact_match": true,
+      "source_sha256": "532dd872c5f3f8b80bd046a8117d95943a9a3995fea0043db76a36168c34f70d"
+    }
+  ],
+  "draft_path": "drafts/B024.json",
+  "draft_sha256": "3b02ad50140f20bb399e739992c1591ee851eb417d657891c916e59e5fcd9fe7",
+  "rules_sha256": "886ae917d96ed2d7a16432573edcb00822daa1c4c26322104ca5d93de7afe150",
+  "checked_utc": "2026-11-13T02:55:53.918565Z"
+}

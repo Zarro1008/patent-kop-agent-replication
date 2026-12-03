@@ -1,0 +1,8 @@
+{
+  "event_id":"B010","event_type":"PATENT","task_context":"SOFTWARE_CODE 目標技術成員資格。","selected_parts":["獨立權利項 1、13"],
+  "alternatives":[{"option":"EXCLUDE","selected":true,"reason":"必要構成為 RAG 文件分塊、索引、增強 query 與自然語言 response，未要求 AI 生成程式碼。"},{"option":"INCLUDE","selected":false,"reason":"若 response 或 fine-tuning 產出 source code 才可能納入；權利項沒有。"},{"option":"BOUNDARY","selected":false,"reason":"標題與 RAG 技術可能涉及軟體實作，但規則要求 AI 直接生成程式碼，不以系統是軟體即納入。"}],
+  "decision":"EXCLUDE","reason":"獨立權利項只要求依文件檢索生成、評估並傳送 final response；一般文件管理、檢索與自然語言回應明屬 SOFTWARE_CODE 排除邊界。","rules_applied":["SOFTWARE_CODE","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B010.json","material_id":"M004","source_path":"materials/M004.json","locator":"claims[0]，獨立權利項 1，RAG response","quote":"generating an augmented query by augmenting the query with information retrieved from at least one of the cache or the search; and\ngenerating a response based on the augmented query","material_sha256":"6c3dc3472971f83d663261fd17a0701c9df215bd17a1e5888238b3d9fee3f84d"},{"result_id":"reads/B010.json","material_id":"M004","source_path":"materials/M004.json","locator":"claims[0]，獨立權利項 1，final response","quote":"generating a final response; and\ntransmitting the final response to the user","material_sha256":"6c3dc3472971f83d663261fd17a0701c9df215bd17a1e5888238b3d9fee3f84d"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇兩個獨立權利項並聚焦生成輸出類型。"},{"code":"KOP-SUB","action":"依 SOFTWARE_CODE 排除邊界判定非成員。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],
+  "limitations":["未提供說明書本文。","無法排除實施例可能生成程式碼，但實施例不能取代權利項必要性。"]
+}

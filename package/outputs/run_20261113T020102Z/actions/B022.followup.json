@@ -1,0 +1,11 @@
+{
+  "event_id": "B022",
+  "feedback_received_utc": "2026-11-13T02:54:25.906983Z",
+  "followup_issued_utc": "2026-11-13T02:54:31.979652Z",
+  "action": "submit",
+  "reason": "檢核有效；獨立 PDF 回傳確認 negative-seed 與 sample-test 引文，維持並提交。",
+  "feedback_sha256": "322eaf1c231f1339294c43c06c707dbe55e449dbf339628845c6d9766fc113ae",
+  "result_path": "results/B022.json",
+  "result_sha256": "2aeb884b10ca166974912e1341d56564f55d6892e292e6dad58e09cfff54e561",
+  "status": "committed"
+}

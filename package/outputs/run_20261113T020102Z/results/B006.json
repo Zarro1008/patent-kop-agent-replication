@@ -1,0 +1,15 @@
+{
+  "event_id":"B006","event_type":"PATENT","task_context":"LIFE_MEDICAL 目標技術成員資格。","selected_parts":["獨立權利項 1","獨立權利項 27"],
+  "alternatives":[
+    {"option":"INCLUDE","selected":true,"reason":"權利項 1 必須以 generative ML 生成小分子 transition state analogues。"},
+    {"option":"EXCLUDE","selected":false,"reason":"權利項 27 偏向 virtual screening 已知化合物，但不能抵銷權利項 1 的明確生成構成。"},
+    {"option":"BOUNDARY","selected":false,"reason":"獨立權利項間有生成與篩選差異，但至少一個獨立發明範圍明確符合。"}
+  ],
+  "decision":"INCLUDE","reason":"獨立權利項 1 將 quantum pharmacophore 傳入 generative ML system，必要地生成 transition state analogues，小分子候選符合 LIFE_MEDICAL。","rules_applied":["LIFE_MEDICAL","目標技術必要性判準"],
+  "evidence":[
+    {"result_id":"reads/B006.json","material_id":"M013","source_path":"materials/M013.json","locator":"claims[0]，獨立權利項 1(c)","quote":"passing the quantum pharmacophore into a computer-implemented machine learning engine configured to generate data defining transition state analogues","material_sha256":"ee1e807315dc4de3b21d1f5d9a1517c385042d7508b77db75e32f5a0b861505a"},
+    {"result_id":"reads/B006.json","material_id":"M013","source_path":"materials/M013.json","locator":"claims[0]，獨立權利項 1，generative system","quote":"the computer-implemented machine learning engine is a generative ML system configured to optimise a cost function","material_sha256":"ee1e807315dc4de3b21d1f5d9a1517c385042d7508b77db75e32f5a0b861505a"}
+  ],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇兩個獨立權利項並以 claim 1 為主要必要性單位。"},{"code":"KOP-SUB","action":"依 LIFE_MEDICAL 判定生成小分子是否為技術核心。"},{"code":"KOP-PRV","action":"保存權利項定位、引文與雜湊。"}],
+  "limitations":["第三方詳目擷取，無說明書本文。","分類發布版次未建立。"]
+}

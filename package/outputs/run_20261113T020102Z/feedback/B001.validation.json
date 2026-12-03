@@ -1,0 +1,27 @@
+{
+  "event_id": "B001",
+  "checker_role": "deterministic structure, provenance, hash, and exact-quote verification only; no semantic adjudication",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "evidence_checks": [
+    {
+      "index": 1,
+      "source_path": "materials/M002.json",
+      "locator": "claims[0]，獨立權利項 1，creator module 與生成步驟",
+      "quote_exact_match": true,
+      "source_sha256": "a1ef4ade7e2161f558a127068c311280f616fac37b19af239bd704d4addc3cda"
+    },
+    {
+      "index": 2,
+      "source_path": "materials/M002.json",
+      "locator": "claims[0]，獨立權利項 1，藥物活性生成與選擇步驟",
+      "quote_exact_match": true,
+      "source_sha256": "a1ef4ade7e2161f558a127068c311280f616fac37b19af239bd704d4addc3cda"
+    }
+  ],
+  "draft_path": "drafts/B001.json",
+  "draft_sha256": "e561663d341e1ffb5586bad6fede81f552b58988c49babb8504b07d9726a99a3",
+  "rules_sha256": "886ae917d96ed2d7a16432573edcb00822daa1c4c26322104ca5d93de7afe150",
+  "checked_utc": "2026-11-13T02:24:09.503287Z"
+}

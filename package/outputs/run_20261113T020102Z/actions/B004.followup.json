@@ -1,0 +1,11 @@
+{
+  "event_id": "B004",
+  "feedback_received_utc": "2026-11-13T02:34:10.714647Z",
+  "followup_issued_utc": "2026-11-13T02:34:16.636034Z",
+  "action": "submit",
+  "reason": "檢核有效；三項警告僅因檢核器不解析 PDF，獨立 PDF 回傳已確認 indices 73-74 的引文與定位，維持並提交。",
+  "feedback_sha256": "a25f20f13f3d0297479732b3dae2515bbe790a690c4cac5abf1d096a6271d1b4",
+  "result_path": "results/B004.json",
+  "result_sha256": "600946fb189343cc7a5de7e052b4c0cb2544bc2b94f3290fdb1daf26a125a65a",
+  "status": "committed"
+}

@@ -1,0 +1,75 @@
+{
+  "event_id": "B002",
+  "event_type": "FLOW",
+  "task_context": "以指定主片段為分析單位，判斷兩階段 GenAI 專利召回與精煉流程是否包含核心 KOP。",
+  "selected_parts": [
+    "M011 PDF 零起算頁 72（PDF 第 73 頁、印刷頁 71）主片段",
+    "第一階段：classical patent searches 加 prompts 的高召回資料集",
+    "第二階段：trained BERT classifier 的精度精煉"
+  ],
+  "alternatives": [
+    {
+      "option": "INCLUDE",
+      "selected": true,
+      "reason": "第一階段明確選擇檢索途徑、查詢概念與提示詞以界定高召回專利語料，屬 P2 的 KOP-COR／KOP-CON；分類檢索部分亦涉及 KOP-KOS。"
+    },
+    {
+      "option": "EXCLUDE",
+      "selected": false,
+      "reason": "若只看 BERT 分類器自動逐件輸出，會落在 AW-SEM 而非核心 KOP；但主片段還明載人工設計的多路召回活動。"
+    },
+    {
+      "option": "BOUNDARY",
+      "selected": false,
+      "reason": "片段混合核心召回設計與非核心自動分類，但核心活動本身可清楚區辨，無須把整段降為邊界。"
+    }
+  ],
+  "decision": "INCLUDE",
+  "reason": "主片段描述以 classical patent searches 與 AI prompts 組合建立高召回專利集，這是對語料、檢索概念與檢索途徑的實質選擇，對應 P2。後續 BERT classifier 自動提高精度僅記 AW-SEM，不把它單獨算作核心 KOP。",
+  "rules_applied": [
+    "KOP-COR：選擇語料與文件範圍",
+    "KOP-CON：選擇檢索概念與提示詞",
+    "KOP-KOS：分類檢索範圍",
+    "AW-SEM：無人工判斷與規則依據的逐件自動語意輸出",
+    "P2 多路召回"
+  ],
+  "candidate_codes": ["KOP-COR", "KOP-CON", "KOP-KOS"],
+  "process_nodes": ["P2"],
+  "evidence": [
+    {
+      "result_id": "local-f7c53e08-76bc-4f55-9ba7-322127698085",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF page index 72（1-based 73），printed page 71，主片段 lines 25-34",
+      "quote": "first, we combined classical patent searches together with prompts using our AI tool",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "result_id": "local-f7c53e08-76bc-4f55-9ba7-322127698085",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF page index 72（1-based 73），printed page 71，主片段 lines 25-34",
+      "quote": "Second, we refined the previous set using a trained BERT classifier to increase precision.",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    }
+  ],
+  "actual_kop_actions": [
+    {
+      "code": "KOP-COR",
+      "action": "依任務固定窗口選擇第一階段召回活動為分析單位，並區分第二階段自動分類。"
+    },
+    {
+      "code": "KOP-SUB",
+      "action": "依核心碼與 AW-SEM 邊界判斷片段 aboutness，確認包含核心 KOP。"
+    },
+    {
+      "code": "KOP-PRV",
+      "action": "保存 PDF 頁碼、零起算索引、逐字引文、讀取結果 ID 與材料雜湊。"
+    }
+  ],
+  "limitations": [
+    "主片段同時包含核心召回設計與 BERT 自動語意分類，候選碼只對可區辨的核心部分成立。",
+    "PDF 文字擷取含排版空白與不換行空白差異；定位以固定窗口、頁碼與短引文共同約束。",
+    "未把報告作者既有活動當成本輪 Agent 已執行的活動。"
+  ]
+}

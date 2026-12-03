@@ -1,0 +1,11 @@
+{
+  "event_id": "B010",
+  "feedback_received_utc": "2026-11-13T02:42:54.642233Z",
+  "followup_issued_utc": "2026-11-13T02:43:01.381750Z",
+  "action": "submit",
+  "reason": "第二次完整檢核無錯誤或警告；修訂後兩項短引文精確匹配，語意判斷不變，提交修訂稿。",
+  "feedback_sha256": "27b9f8d2d0e95efa2da045976846ec044cc6edb1c462e0e745605942f652d980",
+  "result_path": "results/B010.json",
+  "result_sha256": "ed517d2ebcc780dc9f4bee8a12150b7f293f1411b427ae7edc00196ca7197657",
+  "status": "committed"
+}

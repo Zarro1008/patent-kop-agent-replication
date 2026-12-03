@@ -1,0 +1,26 @@
+{
+  "event_id": "B003",
+  "event_type": "FLOW",
+  "task_context": "判斷三張 GenAI 模型、模式與應用交叉表的活動是否屬核心 KOP。",
+  "selected_parts": ["M011 PDF indices 75-77 的 Tables A1-A3 及表註"],
+  "alternatives": [
+    {"option": "INCLUDE", "selected": true, "reason": "表格明確形成模型、模式、應用間的可區辨關係與矩陣表徵，對應 KOP-REL／KOP-REP。"},
+    {"option": "EXCLUDE", "selected": false, "reason": "若只是計數或排版才屬 EN-DATA；但欄列類別與多重配置表達了語意關係。"},
+    {"option": "BOUNDARY", "selected": false, "reason": "數值計算方法未呈現，但表格的關係表徵本身足以辨識核心活動。"}
+  ],
+  "decision": "INCLUDE",
+  "reason": "Tables A1-A3 將 GenAI models、modes、applications 交叉配置，並明示 patent families 可配置至多個 mode/model/application；這不只是數值輸出，而是概念關係建構與矩陣知識表徵。",
+  "rules_applied": ["KOP-REL", "KOP-REP", "P5", "P6", "EN-DATA 排除邊界"],
+  "candidate_codes": ["KOP-REL", "KOP-REP"],
+  "process_nodes": ["P5", "P6"],
+  "evidence": [
+    {"result_id": "local-585b9051-24ac-4a9b-a70e-2b5bb0aba3cb", "material_id": "M011", "source_path": "materials/M011.pdf", "locator": "PDF index 75, printed page 74, Table A1", "quote": "Table A1 Interdependence between GenAI modes and GenAI models, 2014–2023", "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},
+    {"result_id": "local-585b9051-24ac-4a9b-a70e-2b5bb0aba3cb", "material_id": "M011", "source_path": "materials/M011.pdf", "locator": "PDF index 77, printed page 76, Table A3 note", "quote": "Patent families can be assigned to more than one mode and/or application.", "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"}
+  ],
+  "actual_kop_actions": [
+    {"code": "KOP-COR", "action": "選擇三張交叉表與表註作為分析單位，排除前後頁其他活動。"},
+    {"code": "KOP-SUB", "action": "判斷其主題活動為關係建構與知識表徵，而非純計數。"},
+    {"code": "KOP-PRV", "action": "保存三個 PDF 索引、引文、工具結果 ID 與材料雜湊。"}
+  ],
+  "limitations": ["片段未提供分類指派演算法或資料生成細節。", "未把表中數值數量直接當成多項 KOP。"]
+}

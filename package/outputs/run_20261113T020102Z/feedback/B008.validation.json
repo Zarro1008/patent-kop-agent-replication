@@ -1,0 +1,27 @@
+{
+  "event_id": "B008",
+  "checker_role": "deterministic structure, provenance, hash, and exact-quote verification only; no semantic adjudication",
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "evidence_checks": [
+    {
+      "index": 1,
+      "source_path": "materials/M012.json",
+      "locator": "claims[0]，獨立權利項 1，LLM 生成 query",
+      "quote_exact_match": true,
+      "source_sha256": "05f36941f7e82698ec52cda90fb1d9d9f6dbe8ad8b0dd8e553eb80f6328e6388"
+    },
+    {
+      "index": 2,
+      "source_path": "materials/M012.json",
+      "locator": "claims[0]，獨立權利項 1，錯誤回饋修正",
+      "quote_exact_match": true,
+      "source_sha256": "05f36941f7e82698ec52cda90fb1d9d9f6dbe8ad8b0dd8e553eb80f6328e6388"
+    }
+  ],
+  "draft_path": "drafts/B008.json",
+  "draft_sha256": "c6268d1c21f98ab4c8d5e156aad45c27a0f9f28ea33c98d901a8c01dfbff1011",
+  "rules_sha256": "886ae917d96ed2d7a16432573edcb00822daa1c4c26322104ca5d93de7afe150",
+  "checked_utc": "2026-11-13T02:40:10.901915Z"
+}

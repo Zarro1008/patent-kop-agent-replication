@@ -1,0 +1,8 @@
+{
+  "event_id":"B015","event_type":"PATENT","task_context":"PHYSICAL_ENGINEERING 目標技術成員資格。","selected_parts":["獨立權利項 1、14、19","從屬權利項 9、20 作輔助"],
+  "alternatives":[{"option":"EXCLUDE","selected":true,"reason":"獨立權利項的必要構成是 housing、light-guiding subsystem、reflectors 與 display coupling；AI 僅在從屬項修改影像／光。"},{"option":"INCLUDE","selected":false,"reason":"若 AI 生成或選擇可物理實現工程設計且為獨立項必要構成才納入；本件沒有。"},{"option":"BOUNDARY","selected":false,"reason":"既有 generative-network 分類與從屬 AI module 不足以取代獨立權利項必要性。"}],
+  "decision":"EXCLUDE","reason":"獨立權利項均可在無 AI 的情況下成立，且 AI 模組只是修改顯示內容，不是生成／選擇可物理實現工程設計。","rules_applied":["PHYSICAL_ENGINEERING","目標技術必要性判準","分類僅供佐證"],
+  "evidence":[{"result_id":"reads/B015.json","material_id":"M015","source_path":"materials/M015.json","locator":"claims[0]，獨立權利項 1","quote":"a light-guiding subsystem secured withing the housing and having a plurality of specular reflectors","material_sha256":"94b55994fd4e733bc82c549bd95ff919e39f7273d619dabb4356f1c82223f73f"},{"result_id":"reads/B015.json","material_id":"M015","source_path":"materials/M015.json","locator":"claims[8]，從屬權利項 9","quote":"an artificial intelligence (AI) module to modify the virtual image","material_sha256":"94b55994fd4e733bc82c549bd95ff919e39f7273d619dabb4356f1c82223f73f"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"分離獨立權利項與從屬 AI 項。"},{"code":"KOP-SUB","action":"依 PHYSICAL_ENGINEERING 必要性判定非成員。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],
+  "limitations":["未提供說明書本文。","分類發布版次未建立。"]
+}

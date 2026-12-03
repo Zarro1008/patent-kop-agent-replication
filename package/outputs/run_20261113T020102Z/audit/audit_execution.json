@@ -1,0 +1,46 @@
+{
+  "run_id": "run_20261113T020102Z",
+  "call_id": "local-175d4819-98ed-4b07-96dd-5621fe71e1e0",
+  "platform_call_id": null,
+  "parent_response_id": null,
+  "tool_name": "local.audit_current_run",
+  "parameters": {
+    "source": "archive/pre_audit_manifest.json",
+    "event_count_expected": 29
+  },
+  "status": "ok",
+  "completed_utc": "2026-11-13T03:09:08.733401Z",
+  "outputs": [
+    {
+      "path": "audit/per_event_audit.json",
+      "sha256": "c2056824e52b994f9eadac591f9b2271fceb0a258cd871da2bb9be2c45e1de32"
+    },
+    {
+      "path": "audit/per_event_audit.md",
+      "sha256": "5c3a98554927aa63516ad67288baa0ccc8b8df4f046f5422e38f15e4754048fb"
+    }
+  ],
+  "summary": {
+    "event_count": 29,
+    "status_counts": {
+      "AG-T1": {
+        "EVIDENCED": 29
+      },
+      "AG-T2": {
+        "EVIDENCED": 29
+      },
+      "AG-T3": {
+        "EVIDENCED": 29
+      },
+      "AG-T4": {
+        "EVIDENCED": 29
+      },
+      "AG-T5": {
+        "EVIDENCED": 29
+      },
+      "KOP_data_sufficiency": {
+        "EVIDENCED": 29
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "event_id": "B005",
+  "feedback_received_utc": "2026-11-13T02:35:36.457432Z",
+  "followup_issued_utc": "2026-11-13T02:35:43.776034Z",
+  "action": "submit",
+  "reason": "檢核有效；獨立 PDF 回傳已顯示 index 73 兩項引文，警告僅為檢核器不解析 PDF，維持並提交。",
+  "feedback_sha256": "a19f6e69fe935ad376d889afe6adbe49474cbb1c1f6001bbc410a0951e07983f",
+  "result_path": "results/B005.json",
+  "result_sha256": "96909749d7d7fbb750e3788c99c042bcfe31da57b400bbc9050ad2828065c4e4",
+  "status": "committed"
+}

@@ -1,0 +1,72 @@
+{
+  "event_id": "B001",
+  "event_type": "PATENT",
+  "task_context": "LIFE_MEDICAL：判斷生成式 AI 產生候選藥物、分子或蛋白質是否為權利項必要技術構成。",
+  "selected_parts": [
+    "獨立權利項 1（方法）",
+    "獨立權利項 17（平台）",
+    "獨立權利項 20（電腦可讀媒體）",
+    "獨立權利項 21（系統）"
+  ],
+  "alternatives": [
+    {
+      "option": "INCLUDE",
+      "selected": true,
+      "reason": "四個獨立權利項均把 creator module 以機器學習模型生成 protein sequence，並依藥物活性選擇序列，列為必要步驟。"
+    },
+    {
+      "option": "EXCLUDE",
+      "selected": false,
+      "reason": "若 AI 僅最佳化合成 recipe 或監測反應而不生成候選蛋白質才可能排除；但獨立權利項明載生成 protein sequence。"
+    },
+    {
+      "option": "BOUNDARY",
+      "selected": false,
+      "reason": "雖摘要偏重合成 recipe 與監測，但權利項對目標技術的必要性已足夠明確。"
+    }
+  ],
+  "decision": "INCLUDE",
+  "reason": "目標技術不是背景或選配實施例：獨立權利項要求 creator module 根據生物脈絡向量與反事實因果推論生成 protein sequence，再依 desired drug activity level 選擇供合成的序列，符合 LIFE_MEDICAL。",
+  "rules_applied": [
+    "LIFE_MEDICAL",
+    "目標技術必要性判準",
+    "既有分類僅供佐證，不代替權利項判讀"
+  ],
+  "evidence": [
+    {
+      "result_id": "local-9eb3b80c-ae11-4d63-b154-87a00d7895c1",
+      "material_id": "M002",
+      "source_path": "materials/M002.json",
+      "locator": "claims[0]，獨立權利項 1，creator module 與生成步驟",
+      "quote": "the creator module comprises the one or more machine learning models that are trained to receive a vector representation of a heterogeneous network of biological context representations and to generate, based on the vector representation and based on using causal inference comprising a counterfactual, the protein sequence",
+      "material_sha256": "a1ef4ade7e2161f558a127068c311280f616fac37b19af239bd704d4addc3cda"
+    },
+    {
+      "result_id": "local-9eb3b80c-ae11-4d63-b154-87a00d7895c1",
+      "material_id": "M002",
+      "source_path": "materials/M002.json",
+      "locator": "claims[0]，獨立權利項 1，藥物活性生成與選擇步驟",
+      "quote": "generating, using the one or more machine learning models of the creator module, the protein sequence based on a desired drug activity level related to an effectiveness of the protein sequence",
+      "material_sha256": "a1ef4ade7e2161f558a127068c311280f616fac37b19af239bd704d4addc3cda"
+    }
+  ],
+  "actual_kop_actions": [
+    {
+      "code": "KOP-COR",
+      "action": "選擇四個獨立權利項為必要性分析單位，摘要與分類僅作背景。"
+    },
+    {
+      "code": "KOP-SUB",
+      "action": "依 LIFE_MEDICAL 定義判定權利項技術核心與目標技術成員資格。"
+    },
+    {
+      "code": "KOP-PRV",
+      "action": "保存逐字引文、權利項定位、讀取結果 ID 與材料 SHA-256。"
+    }
+  ],
+  "limitations": [
+    "材料為保存的第三方詳目擷取，非新取得官方全文。",
+    "未提供說明書本文。",
+    "未建立分類發布版次；本判斷未以分類作為決定依據。"
+  ]
+}

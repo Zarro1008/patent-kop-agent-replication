@@ -1,0 +1,11 @@
+{
+  "event_id": "B026",
+  "feedback_received_utc": "2026-11-13T02:57:03.752241Z",
+  "followup_issued_utc": "2026-11-13T02:57:10.209279Z",
+  "action": "submit",
+  "reason": "完整檢核無錯誤或警告；有效獨立項引文精確匹配，維持並提交。",
+  "feedback_sha256": "f7dadd23897728dfb1966103043ba92d5d35c49cfc34df81217dc4c07bf530b1",
+  "result_path": "results/B026.json",
+  "result_sha256": "82c4ecb8ba892ffbbc6b8297756dc220ed41ea002c7af149d7b320b03305488c",
+  "status": "committed"
+}

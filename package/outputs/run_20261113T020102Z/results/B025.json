@@ -1,0 +1,7 @@
+{
+  "event_id":"B025","event_type":"PATENT","task_context":"SOFTWARE_CODE 目標技術成員資格。","selected_parts":["獨立權利項 1、25、26","從屬權利項 17-20"],
+  "alternatives":[{"option":"EXCLUDE","selected":true,"reason":"獨立項只將 AI vector output 映射為 tags/actions；code-support 從屬項輸出 recommendations/documents，未要求生成程式碼。"},{"option":"INCLUDE","selected":false,"reason":"若 AI 必須產生 source code 才納入；tuning with code samples 不等於 code generation。"},{"option":"BOUNDARY","selected":false,"reason":"optimized output 未明定為程式碼，故不能推定符合。"}],
+  "decision":"EXCLUDE","reason":"必要構成是知識圖譜脈絡化、標籤映射與自動化 action；code domain 的從屬項只產生 recommendations 或文件，未見 AI 直接生成 code。","rules_applied":["SOFTWARE_CODE","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B025.json","material_id":"M009","source_path":"materials/M009.json","locator":"claims[0]，獨立權利項 1","quote":"receiving a vector-based output from the artificial intelligence","material_sha256":"0b60f4574de2ed1b5cd985cf4b670560095cce29911fcdd0541a5f4d6220f848"},{"result_id":"reads/B025.json","material_id":"M009","source_path":"materials/M009.json","locator":"claims[17]，從屬權利項 18","quote":"determining a set of recommendations based on the vector-based output from the artificial intelligence","material_sha256":"0b60f4574de2ed1b5cd985cf4b670560095cce29911fcdd0541a5f4d6220f848"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"分離獨立項與 code-support 從屬項。"},{"code":"KOP-SUB","action":"依 SOFTWARE_CODE 判定輸出是否為程式碼。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],"limitations":["未提供說明書本文，optimized output 的具體格式未知。"]
+}

@@ -1,0 +1,7 @@
+{
+  "event_id":"B018","event_type":"PATENT","task_context":"LIFE_MEDICAL 目標技術成員資格。","selected_parts":["獨立權利項 1"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"generative model 必須生成與 biological target/ligand 互作的化合物結構，篩出可合成 hits 並合成。"},{"option":"EXCLUDE","selected":false,"reason":"不是僅篩選已知化合物；明載生成 structures。"},{"option":"BOUNDARY","selected":false,"reason":"無關鍵歧義。"}],
+  "decision":"INCLUDE","reason":"獨立項以 generative model 生成候選化合物結構，依 biological target 與 reward/refinement 優先化，再提供並合成可合成 hit structures，符合 LIFE_MEDICAL。","rules_applied":["LIFE_MEDICAL","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B018.json","material_id":"M008","source_path":"materials/M008.json","locator":"claims[0]，獨立權利項 1","quote":"generating structures of generated compounds with each generative model","material_sha256":"8917bba0958ee77db83c381847ab43bc95d83ae57a00c9d99b92d98a904b26a6"},{"result_id":"reads/B018.json","material_id":"M008","source_path":"materials/M008.json","locator":"claims[0]，獨立權利項 1，synthesizable hits","quote":"providing chemical structures of the synthesizable hit structures","material_sha256":"8917bba0958ee77db83c381847ab43bc95d83ae57a00c9d99b92d98a904b26a6"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇獨立權利項 1 的生成與合成步驟。"},{"code":"KOP-SUB","action":"依 LIFE_MEDICAL 判定成員資格。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],"limitations":["未提供說明書本文。"]
+}

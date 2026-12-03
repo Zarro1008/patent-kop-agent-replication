@@ -1,0 +1,36 @@
+{
+  "run_id": "run_20261113T020102Z",
+  "created_utc": "2026-11-13T02:02:55.635612Z",
+  "contamination_check": "No visible case-level prior answers, reasons, distributions, or audit results detected before execution.",
+  "scope": "Package inputs only; no external files, memory, version history, or network.",
+  "model_settings": {
+    "model": "GPT-5 family (exact platform model identifier unavailable)",
+    "other_settings": null
+  },
+  "platform_ids": {
+    "response_id": null,
+    "call_id": null
+  },
+  "snapshots": [
+    {
+      "path": "README.md",
+      "sha256": "0c78b13f9d72b8f915dfb54af10c38bc73be57e207cf4d59d3f01eb4bddd33bb"
+    },
+    {
+      "path": "prompts/agent_prompt.md",
+      "sha256": "52911e36a7a35b50fdffe4d15941ddac3ec7b403b53956e6b8077ef159e0c86e"
+    },
+    {
+      "path": "rules.md",
+      "sha256": "886ae917d96ed2d7a16432573edcb00822daa1c4c26322104ca5d93de7afe150"
+    },
+    {
+      "path": "cases.json",
+      "sha256": "c90d2973f88fb559f789cbb920c72f646c063970cd85db4b4f124f2a70db30bb"
+    },
+    {
+      "path": "materials/manifest.json",
+      "sha256": "cba50dcb0895f40d1657145cc8842855aa827a3ccb8033fb0b5b25073c6c859d"
+    }
+  ]
+}

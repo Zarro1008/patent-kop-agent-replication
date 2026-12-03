@@ -1,0 +1,8 @@
+{
+  "event_id":"B019","event_type":"PATENT","task_context":"PHYSICAL_ENGINEERING 目標技術成員資格。","selected_parts":["首項獨立權利項韓文原文及附帶英文翻譯","從屬 AI 項（claims[12]）"],
+  "alternatives":[{"option":"EXCLUDE","selected":true,"reason":"獨立項必要構成是輸入串流、功能、視覺模板與 GUI；AI 僅從屬地生成顯示內容，非物理工程設計。"},{"option":"INCLUDE","selected":false,"reason":"若 AI 生成／選擇可物理實現顯示器結構才納入；本件未見。"},{"option":"BOUNDARY","selected":false,"reason":"語言與翻譯有侷限，但原文及附帶翻譯均未顯示物理設計生成。"}],
+  "decision":"EXCLUDE","reason":"首項獨立權利項不要求 AI；從屬 AI 功能只依 user input 生成 display content，屬內容而非可物理實現工程設計。","rules_applied":["PHYSICAL_ENGINEERING","目標技術必要性判準","多語來源限制"],
+  "evidence":[{"result_id":"reads/B019.json","material_id":"M001","source_path":"materials/M001.json","locator":"claims[0]，首項獨立權利項附帶英文翻譯","quote":"A graphical user interface configured to generate a graphical representation of a plurality of functions, input streams, and visual templates","material_sha256":"db200c6ef456d68003f468ba7d5db6e052a0aee097bc563d91d794e58f38cd6e"},{"result_id":"reads/B019.json","material_id":"M001","source_path":"materials/M001.json","locator":"claims[12]，從屬 AI 項附帶英文翻譯","quote":"an artificial intelligence (AI) function configured to generate at least a portion of display content based on user input","material_sha256":"db200c6ef456d68003f468ba7d5db6e052a0aee097bc563d91d794e58f38cd6e"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"分離獨立項與從屬 AI 項，取消項不作證據。"},{"code":"KOP-SUB","action":"依物理工程設計必要性判定非成員。"},{"code":"KOP-PRV","action":"保存原始多語權利項定位與雜湊。"}],
+  "limitations":["權利項含韓文與包內英文翻譯，未獨立驗證翻譯。","未提供說明書本文。"]
+}

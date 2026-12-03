@@ -1,0 +1,15 @@
+{
+  "event_id":"B005","event_type":"FLOW","task_context":"判斷 Method 1a 的 generic-term/classification patent search 是否為核心 KOP。","selected_parts":["M011 PDF index 73 固定三行主片段"],
+  "alternatives":[
+    {"option":"INCLUDE","selected":true,"reason":"選擇 generative AI 關鍵詞概念並調整不同分類中的廣窄範圍，屬檢索概念、KOS 範圍與語料界定。"},
+    {"option":"EXCLUDE","selected":false,"reason":"若僅執行查詢或下載才是支援活動；此片段明載概念與分類範圍設計。"},
+    {"option":"BOUNDARY","selected":false,"reason":"未列完整 query syntax，但核心選擇足以辨識。"}
+  ],
+  "decision":"INCLUDE","reason":"Method 1a 使用 generic term 作 keyword concept，並在不同 patent classifications 中調整廣窄，對應 P2 的 KOP-CON、KOP-KOS 與 KOP-COR。","rules_applied":["KOP-CON","KOP-KOS","KOP-COR","P2"],"candidate_codes":["KOP-CON","KOP-KOS","KOP-COR"],"process_nodes":["P2"],
+  "evidence":[
+    {"result_id":"local-cae69b54-be94-4010-9a17-8d9846865f79","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 73, printed page 72, Method 1a","quote":"A patent search using generic terms such as “generative AI” to locate patents using specific keyword concepts only.","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},
+    {"result_id":"local-cae69b54-be94-4010-9a17-8d9846865f79","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 73, printed page 72, Method 1a","quote":"These concepts are searched more broadly or narrowly in different patent classifications.","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"}
+  ],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選定 Method 1a 固定窗口作分析單位。"},{"code":"KOP-SUB","action":"依概念與分類檢索邊界判定核心 KOP。"},{"code":"KOP-PRV","action":"保存頁索引、引文、結果 ID 與雜湊。"}],
+  "limitations":["未提供完整查詢式與各分類代碼。"]
+}

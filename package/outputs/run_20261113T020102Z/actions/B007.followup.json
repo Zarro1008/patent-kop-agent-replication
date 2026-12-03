@@ -1,0 +1,11 @@
+{
+  "event_id": "B007",
+  "feedback_received_utc": "2026-11-13T02:39:27.473045Z",
+  "followup_issued_utc": "2026-11-13T02:39:33.211421Z",
+  "action": "submit",
+  "reason": "檢核有效；PDF 補查確認兩項引文，警告僅屬檢核器解析限制，維持 EXCLUDE 並提交。",
+  "feedback_sha256": "0f122df94a36706f9bb303d60563529d07bf68ba7921a5cf1c62c3e2dc7c6d09",
+  "result_path": "results/B007.json",
+  "result_sha256": "108323221abd2b955a132ba846aaf3a685254a19a41496d30eeb3a518c6b4671",
+  "status": "committed"
+}

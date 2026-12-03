@@ -1,0 +1,8 @@
+{
+  "event_id":"B013","event_type":"PATENT","task_context":"SOFTWARE_CODE 目標技術成員資格。","selected_parts":["獨立權利項 1、8、13"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"獨立權利項必要地提示 ML chatbot 生成並更新 network security vulnerability testing code。"},{"option":"EXCLUDE","selected":false,"reason":"不是只產生安全建議；生成的程式碼被接收並執行掃描。"},{"option":"BOUNDARY","selected":false,"reason":"無關鍵歧義。"}],
+  "decision":"INCLUDE","reason":"AI 直接生成可執行的漏洞測試程式碼及其更新版本，是獨立權利項必要構成，符合 SOFTWARE_CODE。","rules_applied":["SOFTWARE_CODE","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B013.json","material_id":"M005","source_path":"materials/M005.json","locator":"claims[0]，獨立權利項 1","quote":"transmit a prompt for a network security vulnerability testing code to a machine learning (ML) chatbot to cause an ML model to generate the network security vulnerability testing code","material_sha256":"0ae920348b78348f711ee7c973e8abc640c63788cbbc77f772b1ddbd7d174f10"},{"result_id":"reads/B013.json","material_id":"M005","source_path":"materials/M005.json","locator":"claims[0]，獨立權利項 1，updated code","quote":"cause the ML model to generate the updated network security vulnerability testing code","material_sha256":"0ae920348b78348f711ee7c973e8abc640c63788cbbc77f772b1ddbd7d174f10"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇三個獨立權利項及生成／更新 code 步驟。"},{"code":"KOP-SUB","action":"依 SOFTWARE_CODE 判定成員資格。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],
+  "limitations":["未提供說明書本文。","分類版本未建立。"]
+}

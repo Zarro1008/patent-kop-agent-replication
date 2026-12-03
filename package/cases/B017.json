@@ -1,0 +1,25 @@
+{
+  "event_id": "B017",
+  "event_type": "FLOW",
+  "material_id": "M011",
+  "task": "判定指定主片段描述之活動是否屬核心 KOP，提出候選碼與適用流程定位",
+  "segmentation_version": "SOURCE-WINDOWS-20261113-v1",
+  "primary_passages": [
+    {
+      "material_id": "M011",
+      "printed_page": 72,
+      "pdf_page_index_zero_based": 73,
+      "line_start_zero_based": 41,
+      "line_end_exclusive": 45,
+      "text": "Method 1b: Five patent searches for the specific search concepts: Generative Adversarial \nNetworks (GAN), Autoregressive Models, Diffusion Models, LLMs and Variational \nAutoencoders. These five concepts are considered as almost a synonym to the concept \n“generative AI.”"
+    }
+  ],
+  "context_pages": [
+    {
+      "printed_page": 72,
+      "pdf_page_index_zero_based": 73,
+      "text": "Patent Landscape Report – Generative Artificial Intelligence\n72\b\nBERT\nBERT (Bidirectional Encoder Representations from Transformers) is a large language model \n(LLM) developed by Google, is built on the Transformer architecture, and was introduced in \n2018 (Devlin et al. 2018). In contrast to modern LLMs that only retain the decoder part of the \noriginal transformer architecture, BERT only keeps the encoder part to address discriminative \ntasks. BERT is pretrained on large amounts of text data. The training involves two main \nprocesses: 1. Masked language modeling, and 2. Next sentence prediction.\nIn masked language modeling, words in the input text are randomly selected and replaced \nwith a special [MASK] token. The model is then trained to predict the original words based on \nthe context provided by the surrounding words. This helps learning the bidirectional context of \nwords in a sentence. \nIn next sentence prediction, the model is trained to predict for pairs of sentences whether the \nsecond sentence in a pair follows the first sentence. This task helps capturing relationships \nbetween sentences and understanding the overall context of the text input.\nIn order to use BERT in practical applications, it is fine-tuned to the specific task with labeled \ndata in a supervised manner. BERT has proven to be highly effective and is utilized in various \nnatural language processing tasks, including text classification, entity recognition, sentiment \nanalysis and more.\nThere are different variants of BERT available, such as BERT Base, BERT Large, cased, uncased \nand there are models that are based on BERT but differ from it in terms of parameters, training \nmethods, languages, such as RoBERTa, DistilBERT, XLM-RoBERTa etc. In this study, we use the \nBERT base uncased model with 110M parameters.\nSentence BERT\nSentence-BERT (SBERT) is a modification of the BERT model and is specifically designed for the \ncalculation of text representations (text embeddings or text vectors). \nThe key idea behind SBERT is to fine-tune BERT on datasets that are crafted for sentence-level \ntasks. The model learns to produce embeddings that capture semantic information about \nsentences. Text similarities can be calculated based on calculations of the cosine-similarity \nof the embeddings. There is a maximum context length, which is typically about 512 tokens, \nso SBERT is not restricted to sentences in the literal sense. There are different types of SBERT \nmodels with varying performance in semantic search, encoding speed and model size.\n \nPatent searches/prompts\nTo gather the basic dataset we have used three approaches:3  \n\t–\nMethod 1a: A patent search using generic terms such as “generative AI” to locate patents \nusing specific keyword concepts only. These concepts are searched more broadly or \nnarrowly in different patent classifications.\n\t–\nMethod 1b: Five patent searches for the specific search concepts: Generative Adversarial \nNetworks (GAN), Autoregressive Models, Diffusion Models, LLMs and Variational \nAutoencoders. These five concepts are considered as almost a synonym to the concept \n“generative AI.”\n\t–\nMethod 2: About one hundred prompts for various concepts of GenAI and its use, by using \nEconSight’s advanced AI search algorithms. \n3\t\nThe patent search definitions and prompts are listed in Appendix A.4.\n"
+    }
+  ],
+  "unit_instruction": "以 primary_passages 為本件分析單位；context_pages 只供理解脈絡，不把整頁全部活動一併判作本事件"
+}

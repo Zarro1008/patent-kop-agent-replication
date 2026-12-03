@@ -1,0 +1,8 @@
+{
+  "event_id":"B007","event_type":"FLOW","task_context":"判斷 BERT 逐件二元分類輸出是否屬核心 KOP。","selected_parts":["M011 PDF index 74 固定主片段"],
+  "alternatives":[{"option":"EXCLUDE","selected":true,"reason":"片段只描述 fine-tuned BERT 自動把專利輸出為 GenAI／not GenAI，符合 AW-SEM。"},{"option":"INCLUDE","selected":false,"reason":"若片段包含人工類目設計、規則判斷或覆核才可能是 KOP-CLS／KOP-VAL；本窗口沒有。"},{"option":"BOUNDARY","selected":false,"reason":"上下文另有 seed 選擇，但依指示不能把上下文活動併入本件。"}],
+  "decision":"EXCLUDE","reason":"分析單位僅是分類器逐件輸出 Class 1／Class 2；沒有人工判斷介入或可追溯至 KOP 規則的依據，應記 AW-SEM，非核心 KOP。","rules_applied":["AW-SEM","KOP-CLS 排除邊界","不把上下文全部活動混入本件"],"candidate_codes":[],"process_nodes":[],
+  "evidence":[{"result_id":"local-53f83974-e91a-4dd2-ae8f-758fbd2092c1","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 74, printed page 73, Class 1/2 lines","quote":"used to classify the patents according to the technology field into two classes","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},{"result_id":"local-53f83974-e91a-4dd2-ae8f-758fbd2092c1","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 74, printed page 73","quote":"Class 1: patent is GenAI","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"限定固定五行分類輸出為分析單位。"},{"code":"KOP-SUB","action":"依 AW-SEM 與 KOP-CLS 邊界判定非核心。"},{"code":"KOP-PRV","action":"保存定位、引文、結果 ID 與雜湊。"}],
+  "limitations":["不評價上下文 seed 建立與抽樣驗證活動。"]
+}

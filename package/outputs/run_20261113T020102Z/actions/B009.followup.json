@@ -1,0 +1,11 @@
+{
+  "event_id": "B009",
+  "feedback_received_utc": "2026-11-13T02:41:12.352774Z",
+  "followup_issued_utc": "2026-11-13T02:41:19.010993Z",
+  "action": "submit",
+  "reason": "檢核有效；PDF 補查完整回傳已確認兩項引文，維持並提交。",
+  "feedback_sha256": "49bee6380f193007c8dc0e805c144e6e50ff8d0af807a8c877d4483aca334a3d",
+  "result_path": "results/B009.json",
+  "result_sha256": "c8ee7266eb3b293489c5ca38c99c5210463153f6db9d7077ec82a13d4bbc7e2a",
+  "status": "committed"
+}

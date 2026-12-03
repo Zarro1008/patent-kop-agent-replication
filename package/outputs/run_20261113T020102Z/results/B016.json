@@ -1,0 +1,8 @@
+{
+  "event_id":"B016","event_type":"PATENT","task_context":"PHYSICAL_ENGINEERING 目標技術成員資格。","selected_parts":["獨立權利項 1、29、30"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"獨立權利項要求 ML 以生成用途創造 novel geometries/design parameters，並有生成之 3D object 產品項。"},{"option":"EXCLUDE","selected":false,"reason":"不是只預測性能或顯示數位影像；生成幾何與設計參數是必要構成。"},{"option":"BOUNDARY","selected":false,"reason":"3D object 可為數位設計，但權利項連結 design、durability、aerodynamics、manufacturing 與實體物件，足以符合可物理實現工程設計。"}],
+  "decision":"INCLUDE","reason":"ML 學習最佳設計參數並創造新幾何或其他 3D object 參數，且權利項 30 直接涵蓋由該方法生成的 3D object，符合 PHYSICAL_ENGINEERING。","rules_applied":["PHYSICAL_ENGINEERING","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B016.json","material_id":"M006","source_path":"materials/M006.json","locator":"claims[0]，獨立權利項 1","quote":"training a machine learning system to learn design parameter values that give rise to an optimally performing version of the 3D object","material_sha256":"5b0139a7a15606d53ea05b1d8fdd161e50f38abd708419fc310025237e930c2d"},{"result_id":"reads/B016.json","material_id":"M006","source_path":"materials/M006.json","locator":"claims[0]，獨立權利項 1，generative output","quote":"the creation of novel geometries or other parameters of the 3D object","material_sha256":"5b0139a7a15606d53ea05b1d8fdd161e50f38abd708419fc310025237e930c2d"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇方法、系統、產品三個獨立權利項。"},{"code":"KOP-SUB","action":"判斷生成幾何是否屬可物理實現工程設計。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],
+  "limitations":["未提供說明書本文，實際製造步驟未見於獨立項。"]
+}

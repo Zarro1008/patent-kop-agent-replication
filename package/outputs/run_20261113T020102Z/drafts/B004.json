@@ -1,0 +1,26 @@
+{
+  "event_id": "B004", "event_type": "FLOW",
+  "task_context": "判斷 GenAI 專利多路召回、種子標註與分類器抽樣驗證流程是否包含核心 KOP。",
+  "selected_parts": ["M011 PDF indices 72-74 的三個固定主片段"],
+  "alternatives": [
+    {"option": "INCLUDE", "selected": true, "reason": "檢索概念／分類範圍設計、正負種子 aboutness 判斷及抽樣驗證均為可辨識核心 KOP。"},
+    {"option": "EXCLUDE", "selected": false, "reason": "BERT 自動分類輸出本身屬 AW-SEM，但不能抹除其前後的人為概念、種子與驗證活動。"},
+    {"option": "BOUNDARY", "selected": false, "reason": "混合自動與核心活動，但三個窗口已足以分離各自角色。"}
+  ],
+  "decision": "INCLUDE",
+  "reason": "Method 1a/1b/2 建構關鍵詞、模型同義概念、分類範圍與 prompts（P2）；seed/negative-seed 的 GenAI 成員資格選擇是 KOP-SUB（P3）；sample-based precision/recall/F1 test 是 KOP-VAL（P7）。BERT 的逐件二元輸出另記 AW-SEM。",
+  "rules_applied": ["KOP-COR", "KOP-CON", "KOP-KOS", "KOP-SUB", "KOP-VAL", "AW-SEM", "P2", "P3", "P7"],
+  "candidate_codes": ["KOP-COR", "KOP-CON", "KOP-KOS", "KOP-SUB", "KOP-VAL"],
+  "process_nodes": ["P2", "P3", "P7"],
+  "evidence": [
+    {"result_id": "local-7832da4b-657c-4f71-8c77-d65fb45e49df", "material_id": "M011", "source_path": "materials/M011.pdf", "locator": "PDF index 73, printed page 72, Patent searches/prompts", "quote": "Five patent searches for the specific search concepts: Generative Adversarial Networks (GAN), Autoregressive Models, Diffusion Models, LLMs and Variational Autoencoders.", "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},
+    {"result_id": "local-7832da4b-657c-4f71-8c77-d65fb45e49df", "material_id": "M011", "source_path": "materials/M011.pdf", "locator": "PDF index 74, printed page 73, seed selection and validation", "quote": "we identified a training dataset of patents that can be assigned to GenAI (seed patents, label 1) and patents that cannot be assigned to GenAI (negative-seed patents, label 2)", "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},
+    {"result_id": "local-7832da4b-657c-4f71-8c77-d65fb45e49df", "material_id": "M011", "source_path": "materials/M011.pdf", "locator": "PDF index 74, printed page 73, sample test", "quote": "A sample-based test of the accuracy of the BERT classifier delivers the following values: precision = 0.8, recall = 0.9, F1 score = 0.85.", "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"}
+  ],
+  "actual_kop_actions": [
+    {"code": "KOP-COR", "action": "分離三個固定窗口中的召回、種子選擇與驗證分析單位。"},
+    {"code": "KOP-SUB", "action": "依規則判斷哪些活動為核心 KOP、哪些僅屬 AW-SEM。"},
+    {"code": "KOP-PRV", "action": "保存頁索引、逐字引文、結果 ID 與 PDF 雜湊。"}
+  ],
+  "limitations": ["片段未交代 seed 選擇者與逐案判準細節。", "分類器二元輸出不計為核心 KOP。"]
+}

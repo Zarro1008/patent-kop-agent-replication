@@ -1,0 +1,11 @@
+{
+  "event_id": "B020",
+  "feedback_received_utc": "2026-11-13T02:52:59.430645Z",
+  "followup_issued_utc": "2026-11-13T02:53:07.476071Z",
+  "action": "submit",
+  "reason": "檢核有效；獨立 PDF 回傳確認兩項 seed 引文，維持並提交。",
+  "feedback_sha256": "aece43074c7badd0b60984b0c69cf13817d95e0d9ce6312668bf10b85680b0cc",
+  "result_path": "results/B020.json",
+  "result_sha256": "7cbcedbd9953ad66162c495019031ab404f5d79109ccca64b69b61c81081abf2",
+  "status": "committed"
+}

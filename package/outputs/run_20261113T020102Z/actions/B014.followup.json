@@ -1,0 +1,11 @@
+{
+  "event_id": "B014",
+  "feedback_received_utc": "2026-11-13T02:47:55.978043Z",
+  "followup_issued_utc": "2026-11-13T02:48:03.000260Z",
+  "action": "submit",
+  "reason": "檢核有效；PDF 補查完整回傳已確認 indices 74-75 引文，維持並提交。",
+  "feedback_sha256": "ba2ca189ba6333d986dc50ad6c0fda25b71b07cf5bf4c8568af9d9b9121e7407",
+  "result_path": "results/B014.json",
+  "result_sha256": "e1d932e9259a8bd86f11dc8f4eb3ecbb2607a5b0fad712919f0fe23c74bf222c",
+  "status": "committed"
+}

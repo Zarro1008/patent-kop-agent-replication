@@ -1,0 +1,79 @@
+{
+  "event_id": "B029",
+  "event_type": "FLOW",
+  "task_context": "判斷申請人／所有權人名稱整併、併購資訊納入及 ultimate owner 指定是否屬核心 KOP。",
+  "selected_parts": [
+    "M011 PDF index 74（報告印刷頁 73）的 Patent applicant/owner 段落"
+  ],
+  "alternatives": [
+    {
+      "option": "INCLUDE",
+      "selected": true,
+      "reason": "原文明示整併錯誤拼寫，並利用併購資訊與 ultimate owner 概念將多個名稱／法律變動脈絡歸於最可能所有權實體，涉及實體同一性與關係判斷。"
+    },
+    {
+      "option": "EXCLUDE",
+      "selected": false,
+      "reason": "這不只是字串格式轉換；處理申請人與所有權人差異、移轉及併購，需要語意層次的實體歸併。"
+    },
+    {
+      "option": "BOUNDARY",
+      "selected": false,
+      "reason": "資料庫如何計算 most probable entity 未揭露，故不推定其內部演算法；但報告採用的正規化與所有權關係活動本身已有直接證據。"
+    }
+  ],
+  "decision": "INCLUDE",
+  "reason": "指定段落明確區分 applicant 與可能隨移轉、出售或併購變動的 owner，並說明為正確分析而整併錯誤拼寫、納入併購資訊，再以 ultimate owner 概念命名最可能實體。這支持 KOP-NRM 的實體同一性判斷，也支持 KOP-REL 的所有權／併購關係整理；流程定位為 P1 與 P5。",
+  "rules_applied": [
+    "KOP-NRM：對名稱或實體作同一性判斷",
+    "KOP-REL：判斷實體間的語意關係",
+    "P1：書目與實體正規化",
+    "P5：實體與技術關係建構"
+  ],
+  "candidate_codes": ["KOP-NRM", "KOP-REL"],
+  "process_nodes": ["P1", "P5"],
+  "evidence": [
+    {
+      "result_id": "local-34bda8ef-c0f6-41af-8dc4-12fb5a8a757b",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 74, printed page 73, Patent applicant/owner paragraph",
+      "quote": "The applicant is not automatically the owner of a patent at a given time, even if that is often the case.",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "result_id": "local-34bda8ef-c0f6-41af-8dc4-12fb5a8a757b",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 74, printed page 73, Patent applicant/owner final sentences",
+      "quote": "For proper analysis, to consolidate incorrect spelling and to include merger and acquisition information in the analysis, the report used the ultimate owner concept in the IFI Claims global patent database.",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "result_id": "local-34bda8ef-c0f6-41af-8dc4-12fb5a8a757b",
+      "material_id": "M011",
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 74, printed page 73, Patent applicant/owner closing sentence",
+      "quote": "The most probable entity was then named as owner.",
+      "material_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    }
+  ],
+  "actual_kop_actions": [
+    {
+      "code": "KOP-COR",
+      "action": "把本事件限定於 applicant/owner 段落，不納入同頁的分類器與專利家族活動。"
+    },
+    {
+      "code": "KOP-SUB",
+      "action": "比較純格式轉換、名稱同一性判斷與所有權關係建構三種可能解釋。"
+    },
+    {
+      "code": "KOP-PRV",
+      "action": "保存三段原文、精確頁碼、工具呼叫 ID 與材料 SHA-256。"
+    }
+  ],
+  "limitations": [
+    "材料未揭露 IFI Claims 估計 most probable entity 的演算法、人工覆核程序或錯誤率。",
+    "本判斷不把資料庫產品本身視為 KOP，只評估報告所描述的實體整併與關係活動。"
+  ]
+}

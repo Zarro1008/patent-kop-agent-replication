@@ -1,0 +1,8 @@
+{
+  "event_id":"B009","event_type":"FLOW","task_context":"判斷 GenAI 概念與 CPC 適用性界定是否為核心 KOP。","selected_parts":["M011 PDF index 72 固定主片段"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"片段界定 GenAI 概念特性、選擇最相關 CPC 節點並辨識 KOS 缺口。"},{"option":"EXCLUDE","selected":false,"reason":"若只是背景敘述可排除，但此段作成概念與分類系統適用性判斷。"},{"option":"BOUNDARY","selected":false,"reason":"未形成正式新類目，但既有 KOS 選擇與概念界定已可辨識。"}],
+  "decision":"INCLUDE","reason":"片段把 GenAI 界定為跨 modes/applications 的 generic concept，並選出 CPC G06N3/045/G06N3/02 為最相關分類，同時指出無專屬類，對應 P0 KOP-FRM/KOP-CON 與 P4 KOP-KOS。","rules_applied":["KOP-FRM","KOP-CON","KOP-KOS","P0","P4"],"candidate_codes":["KOP-FRM","KOP-CON","KOP-KOS"],"process_nodes":["P0","P4"],
+  "evidence":[{"result_id":"local-609ef730-935c-4e35-912f-8b68a7c43b42","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 72, printed page 71","quote":"The most relevant patent classifications for GenAI are found in the Co-operative Classification Scheme","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},{"result_id":"local-609ef730-935c-4e35-912f-8b68a7c43b42","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 72, printed page 71","quote":"GenAI can be viewed as a generic concept corresponding to the application of specific software methods to a large number of datasets (“modes”), addressing multiple applications.","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選定概念與分類適用性固定窗口。"},{"code":"KOP-SUB","action":"依 KOP-FRM/KOP-KOS 定義判斷其核心活動。"},{"code":"KOP-PRV","action":"保存頁索引、引文與雜湊。"}],
+  "limitations":["片段指出 CPC 正在重分類，未提供分類發布版次。"]
+}

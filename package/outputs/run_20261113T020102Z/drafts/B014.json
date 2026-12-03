@@ -1,0 +1,7 @@
+{
+  "event_id":"B014","event_type":"FLOW","task_context":"判斷 simple patent family 計數單位與代表成員選擇是否為核心 KOP。","selected_parts":["M011 PDF indices 74-75 固定主片段"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"片段選擇 simple family 作發明代理分析單位，依共同 priority/相同技術內容作同一性判斷並選代表成員。"},{"option":"EXCLUDE","selected":false,"reason":"純計數屬 EN-DATA，但家族界定與代表文件選擇是 KOP-COR/KOP-NRM。"},{"option":"BOUNDARY","selected":false,"reason":"計數與核心活動並存，但可清楚分離。"}],
+  "decision":"INCLUDE","reason":"以 simple patent families 取代個別文件作分析單位，將同一發明的跨國文件視為相同技術內容並使用代表 member，對應 P1 KOP-COR/KOP-NRM；後續加總本身不計核心。","rules_applied":["KOP-COR","KOP-NRM","EN-DATA","P1"],"candidate_codes":["KOP-COR","KOP-NRM"],"process_nodes":["P1"],
+  "evidence":[{"result_id":"local-47c82071-7144-4b96-a6c4-225e21e44918","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 74, printed page 73","quote":"Simple patent families are counted as a proxy for individual inventions in the report.","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},{"result_id":"local-47c82071-7144-4b96-a6c4-225e21e44918","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 75, printed page 74","quote":"using a representative patent family member for each patent family","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇兩段家族分析單位說明。"},{"code":"KOP-SUB","action":"區分家族同一性／單位選擇與純計數。"},{"code":"KOP-PRV","action":"保存頁索引、引文與雜湊。"}],"limitations":["片段未提供實際家族合併紀錄。"]
+}

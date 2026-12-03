@@ -1,0 +1,11 @@
+{
+  "event_id": "B003",
+  "feedback_received_utc": "2026-11-13T02:28:47.084067Z",
+  "followup_issued_utc": "2026-11-13T02:28:53.117493Z",
+  "action": "submit",
+  "reason": "檢核結構與雜湊有效；兩項 PDF 引文已由獨立 read_flow_pdf 回傳於 indices 75、77，警告僅表示檢核器不直接解析 PDF，維持並提交。",
+  "feedback_sha256": "6eaee51f92c6ef98be15861bd3945a992264932f49f8db679545addb514649f4",
+  "result_path": "results/B003.json",
+  "result_sha256": "9ddedd2196870eba5591baac06f123e24e984d6df3ad81477c9b50be5fd3a650",
+  "status": "committed"
+}

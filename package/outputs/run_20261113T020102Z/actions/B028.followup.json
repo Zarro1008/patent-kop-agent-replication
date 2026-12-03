@@ -1,0 +1,11 @@
+{
+  "event_id": "B028",
+  "feedback_received_utc": "2026-11-13T03:02:16.456066Z",
+  "followup_issued_utc": "2026-11-13T03:02:23.817579Z",
+  "action": "submit",
+  "reason": "結構、來源與雜湊檢核有效；PDF 引文已由 exact-page 呼叫 local-ef1123e6-cc24-4563-bc1c-aea299dfb078 核對，維持 INCLUDE（KOP-CON、KOP-COR；P2）。",
+  "feedback_sha256": "33bbf91581d11c148ed018b955940221967ed191df6fc11a255131707ee83ad9",
+  "result_path": "results/B028.json",
+  "result_sha256": "c3a1f144712bd81d6d60855efbce54245e07e9d63a45527352a3e6480b9cee38",
+  "status": "committed"
+}

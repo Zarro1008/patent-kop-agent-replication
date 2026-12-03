@@ -1,0 +1,8 @@
+{
+  "event_id":"B008","event_type":"PATENT","task_context":"SOFTWARE_CODE 目標技術成員資格。","selected_parts":["獨立權利項 1、9、17"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"三個獨立權利項都要求 LLM 生成可送至 server endpoint 的 query，並依 source code error 生成 revised query。"},{"option":"EXCLUDE","selected":false,"reason":"若 query 只是自然語言查詢則可排除，但權利項明載 source code error、錯誤位置與 endpoint 執行。"},{"option":"BOUNDARY","selected":false,"reason":"query 語言類型未命名，惟權利項對其程式性質與生成修正流程已足夠。"}],
+  "decision":"INCLUDE","reason":"必要技術構成是 LLM 直接生成可執行／傳送的資料查詢程式，收到 source code error 後再生成修訂 query，符合 AI 直接生成程式碼。","rules_applied":["SOFTWARE_CODE","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B008.json","material_id":"M012","source_path":"materials/M012.json","locator":"claims[0]，獨立權利項 1，LLM 生成 query","quote":"instructing the LLM to generate a query purporting to retrieve data satisfying the one or more criteria","material_sha256":"05f36941f7e82698ec52cda90fb1d9d9f6dbe8ad8b0dd8e553eb80f6328e6388"},{"result_id":"reads/B008.json","material_id":"M012","source_path":"materials/M012.json","locator":"claims[0]，獨立權利項 1，錯誤回饋修正","quote":"a server response including error data indicating a source code error associated with the generated query","material_sha256":"05f36941f7e82698ec52cda90fb1d9d9f6dbe8ad8b0dd8e553eb80f6328e6388"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇三個獨立權利項並聚焦 query 生成與修正步驟。"},{"code":"KOP-SUB","action":"依 SOFTWARE_CODE 邊界判斷 query 是否為直接生成程式碼。"},{"code":"KOP-PRV","action":"保存權利項引文與材料雜湊。"}],
+  "limitations":["未提供說明書本文與 query language 具體語法。","分類版本未建立，分類僅作佐證。"]
+}

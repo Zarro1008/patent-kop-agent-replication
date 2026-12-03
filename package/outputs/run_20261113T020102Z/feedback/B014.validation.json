@@ -1,0 +1,30 @@
+{
+  "event_id": "B014",
+  "checker_role": "deterministic structure, provenance, hash, and exact-quote verification only; no semantic adjudication",
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "evidence 1: PDF quote requires task excerpt or external extractor; not text-checked",
+    "evidence 2: PDF quote requires task excerpt or external extractor; not text-checked"
+  ],
+  "evidence_checks": [
+    {
+      "index": 1,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 74, printed page 73",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "index": 2,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 75, printed page 74",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    }
+  ],
+  "draft_path": "drafts/B014.json",
+  "draft_sha256": "e1d932e9259a8bd86f11dc8f4eb3ecbb2607a5b0fad712919f0fe23c74bf222c",
+  "rules_sha256": "886ae917d96ed2d7a16432573edcb00822daa1c4c26322104ca5d93de7afe150",
+  "checked_utc": "2026-11-13T02:47:55.978043Z"
+}

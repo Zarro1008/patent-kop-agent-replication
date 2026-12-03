@@ -1,0 +1,7 @@
+{
+  "event_id":"B023","event_type":"PATENT","task_context":"LIFE_MEDICAL 目標技術成員資格。","selected_parts":["獨立權利項 1、11、18、23"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"所有獨立權利項以 creator/generator model 生成含 protein sequence 的 candidate drug compound。"},{"option":"EXCLUDE","selected":false,"reason":"不是只建立 knowledge graph 或預測活性；生成候選藥物是必要步驟。"},{"option":"BOUNDARY","selected":false,"reason":"無關鍵歧義。"}],
+  "decision":"INCLUDE","reason":"AI creator module 從低維向量生成蛋白質序列候選藥物，generator/discriminator 再依 biomedical effectiveness 訓練篩選，符合 LIFE_MEDICAL。","rules_applied":["LIFE_MEDICAL","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B023.json","material_id":"M003","source_path":"materials/M003.json","locator":"claims[0]，獨立權利項 1","quote":"generating, using the lower-dimensional vector, a candidate drug compound comprising a protein sequence via a creator module of the artificial intelligence engine","material_sha256":"646644fc684a356a619704311e60a631377774cb8d8264a92c3208266ee75d3b"},{"result_id":"reads/B023.json","material_id":"M003","source_path":"materials/M003.json","locator":"claims[0]，獨立權利項 1，generator","quote":"the generator machine learning model is trained to receive the lower-dimensional vector and to generate","material_sha256":"646644fc684a356a619704311e60a631377774cb8d8264a92c3208266ee75d3b"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇四個獨立權利項與生成步驟。"},{"code":"KOP-SUB","action":"依 LIFE_MEDICAL 判定成員資格。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],"limitations":["未提供說明書本文。"]
+}

@@ -1,0 +1,11 @@
+{
+  "event_id": "B015",
+  "feedback_received_utc": "2026-11-13T02:48:51.601628Z",
+  "followup_issued_utc": "2026-11-13T02:49:00.855752Z",
+  "action": "submit",
+  "reason": "完整檢核無錯誤或警告；獨立項與從屬 AI 項引文精確匹配，維持 EXCLUDE 並提交。",
+  "feedback_sha256": "3eb318d54db8caa182ef98e83a23465a5cda9969a78dcb5ee8b9c87528cece16",
+  "result_path": "results/B015.json",
+  "result_sha256": "92cb9cb449e69f5fff06f9acf77f38509dd7da73646181572cb6eff8df38fcef",
+  "status": "committed"
+}

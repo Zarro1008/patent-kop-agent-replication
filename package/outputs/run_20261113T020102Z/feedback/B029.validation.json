@@ -1,0 +1,38 @@
+{
+  "event_id": "B029",
+  "checker_role": "deterministic structure, provenance, hash, and exact-quote verification only; no semantic adjudication",
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "evidence 1: PDF quote requires task excerpt or external extractor; not text-checked",
+    "evidence 2: PDF quote requires task excerpt or external extractor; not text-checked",
+    "evidence 3: PDF quote requires task excerpt or external extractor; not text-checked"
+  ],
+  "evidence_checks": [
+    {
+      "index": 1,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 74, printed page 73, Patent applicant/owner paragraph",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "index": 2,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 74, printed page 73, Patent applicant/owner final sentences",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    },
+    {
+      "index": 3,
+      "source_path": "materials/M011.pdf",
+      "locator": "PDF index 74, printed page 73, Patent applicant/owner closing sentence",
+      "quote_exact_match": false,
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"
+    }
+  ],
+  "draft_path": "drafts/B029.json",
+  "draft_sha256": "bfd071a790947f03776d1323ba42153efba59459c356336681c0a8d64c4b5aff",
+  "rules_sha256": "886ae917d96ed2d7a16432573edcb00822daa1c4c26322104ca5d93de7afe150",
+  "checked_utc": "2026-11-13T03:03:31.039948Z"
+}

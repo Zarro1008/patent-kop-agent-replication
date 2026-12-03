@@ -1,0 +1,7 @@
+{
+  "event_id": "B010",
+  "event_type": "PATENT",
+  "material_id": "M004",
+  "task": "選擇必要文件部分，依領域範圍作目標技術成員資格候選判斷",
+  "domain": "SOFTWARE_CODE"
+}

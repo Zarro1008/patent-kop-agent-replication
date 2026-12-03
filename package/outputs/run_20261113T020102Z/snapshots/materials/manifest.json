@@ -1,0 +1,239 @@
+{
+  "materials": [
+    {
+      "material_id": "M001",
+      "path": "materials/M001.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "KR102943605B1",
+      "source_sha256": "25a2cf5f69b2b27b7dc063107d2af83177bfbd805cf3006f59b8bc9a067e115c",
+      "package_sha256": "db200c6ef456d68003f468ba7d5db6e052a0aee097bc563d91d794e58f38cd6e",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M002",
+      "path": "materials/M002.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US11587643B2",
+      "source_sha256": "76dac0622ea671e65fc89f171747b6f47bda9e8430fa85c98f8ad4a3b21d8c15",
+      "package_sha256": "a1ef4ade7e2161f558a127068c311280f616fac37b19af239bd704d4addc3cda",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M003",
+      "path": "materials/M003.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US12462902B2",
+      "source_sha256": "6ac3ee43d7239cbe31df048dc4bea54e231ea77ec6815311961db8be705cf996",
+      "package_sha256": "646644fc684a356a619704311e60a631377774cb8d8264a92c3208266ee75d3b",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M004",
+      "path": "materials/M004.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US12405978B2",
+      "source_sha256": "10168393af3f68d69187ec9a5fdb473a5a319588f8302a01265fc723faa7f86d",
+      "package_sha256": "6c3dc3472971f83d663261fd17a0701c9df215bd17a1e5888238b3d9fee3f84d",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M005",
+      "path": "materials/M005.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US12461841B2",
+      "source_sha256": "58a2f4c16561211c91b49aa90aaf8d12d6e074355e1b8d1a56d23e9f3832829b",
+      "package_sha256": "0ae920348b78348f711ee7c973e8abc640c63788cbbc77f772b1ddbd7d174f10",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M006",
+      "path": "materials/M006.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US20240135259A1",
+      "source_sha256": "f70f05c98bcceae639e79e4fef5fbb62c802b878892573fd708712a900a83d6c",
+      "package_sha256": "5b0139a7a15606d53ea05b1d8fdd161e50f38abd708419fc310025237e930c2d",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M007",
+      "path": "materials/M007.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US20250045304A1",
+      "source_sha256": "0a0cb29aa63d4313b5151c45910826841883524546399d9c602e04d8c767bcea",
+      "package_sha256": "c21122fe83a41c042e640334adda8ad6e388219207d603347cdabd393839374a",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M008",
+      "path": "materials/M008.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US12293809B2",
+      "source_sha256": "b3328dc890e21bfc03c01f4166454caa36c36e88fa90b8d74b9a623756146f61",
+      "package_sha256": "8917bba0958ee77db83c381847ab43bc95d83ae57a00c9d99b92d98a904b26a6",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M009",
+      "path": "materials/M009.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US20240354567A1",
+      "source_sha256": "c68cdfc3beb0794f9792f209f6ecba6a84fdf3b15ffe4e2fc64eedf248c12895",
+      "package_sha256": "0b60f4574de2ed1b5cd985cf4b670560095cce29911fcdd0541a5f4d6220f848",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M010",
+      "path": "materials/M010.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US11967400B2",
+      "source_sha256": "ba48ed7c3a99ec2124026c72ac08b8c716215ab75b5c0498213cb69b829a9a41",
+      "package_sha256": "532dd872c5f3f8b80bd046a8117d95943a9a3995fea0043db76a36168c34f70d",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M011",
+      "path": "materials/M011.pdf",
+      "kind": "ORIGINAL_REPORT_PDF",
+      "source_identifier": "10.34667/tind.49740",
+      "source_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2",
+      "package_sha256": "2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2",
+      "snapshot_date": "2026-07-15",
+      "projection": "byte-identical copy"
+    },
+    {
+      "material_id": "M012",
+      "path": "materials/M012.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US12411841B2",
+      "source_sha256": "5807063b7edb8f2b81d22c9b40868531a431bbedb17afe9967c74a1cc16b9aa3",
+      "package_sha256": "05f36941f7e82698ec52cda90fb1d9d9f6dbe8ad8b0dd8e553eb80f6328e6388",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M013",
+      "path": "materials/M013.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US12283350B2",
+      "source_sha256": "adc759198edb790f5f52db360b5eba5e1f3dcfdbf272f92e227f5fc399e90aee",
+      "package_sha256": "ee1e807315dc4de3b21d1f5d9a1517c385042d7508b77db75e32f5a0b861505a",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M014",
+      "path": "materials/M014.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US20240378330A1",
+      "source_sha256": "478cb9328d650959be4624f16ecd04be4e7118a89d589ccddc7c836326caaff0",
+      "package_sha256": "6c60013ae929b75719140cafe865f6aa1c510dbe21a9666f625c327441e40f93",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M015",
+      "path": "materials/M015.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US20240385436A1",
+      "source_sha256": "2d0c53bea7372c768d20d1d0c69291123c1921fe24c8dd5fd5d5f556b3a16f66",
+      "package_sha256": "94b55994fd4e733bc82c549bd95ff919e39f7273d619dabb4356f1c82223f73f",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    },
+    {
+      "material_id": "M016",
+      "path": "materials/M016.json",
+      "kind": "PATENT_DETAIL_FIELD_PROJECTION",
+      "source_identifier": "US12591415B2",
+      "source_sha256": "c75c50f574458fefb016145126718f6029fc509f13fb6712217b928b9773a08b",
+      "package_sha256": "42ab067e30d77c2cde1b6a348c9b29c2751a0da8513f85ba5047c793a2b99971",
+      "snapshot_date": "2026-07-15",
+      "projection": "Original field values unchanged; research annotations, tracking metadata and filesystem paths not included",
+      "limitations": [
+        "Saved third-party extraction, not newly fetched official full text",
+        "Description body unavailable in this input",
+        "Classification release version not established by retrieval date"
+      ]
+    }
+  ]
+}

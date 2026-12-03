@@ -1,0 +1,7 @@
+{
+  "event_id":"B017","event_type":"FLOW","task_context":"判斷 Method 1b 模型概念同義檢索是否為核心 KOP。","selected_parts":["M011 PDF index 73 固定主片段"],
+  "alternatives":[{"option":"INCLUDE","selected":true,"reason":"選擇五個 specific search concepts 並判定其與 generative AI 近同義，用以形成五路專利檢索。"},{"option":"EXCLUDE","selected":false,"reason":"不是直接複製所有名詞或純執行查詢，而是概念與同義關係選擇。"},{"option":"BOUNDARY","selected":false,"reason":"almost a synonym 保留語意近似，但不妨礙核心概念選擇的辨識。"}],
+  "decision":"INCLUDE","reason":"片段作成 GAN、autoregressive、diffusion、LLM、VAE 與 GenAI 的同義／近同義概念選擇，並據此建立多路檢索，對應 P2 KOP-CON/KOP-COR。","rules_applied":["KOP-CON","KOP-COR","P2"],"candidate_codes":["KOP-CON","KOP-COR"],"process_nodes":["P2"],
+  "evidence":[{"result_id":"local-d6b469a7-5f8e-4161-b952-4566048da6a7","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 73, printed page 72, Method 1b","quote":"Five patent searches for the specific search concepts","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"},{"result_id":"local-d6b469a7-5f8e-4161-b952-4566048da6a7","material_id":"M011","source_path":"materials/M011.pdf","locator":"PDF index 73, printed page 72, Method 1b","quote":"These five concepts are considered as almost a synonym to the concept “generative AI.”","material_sha256":"2d346c7db038af44deba455cfe23516903266f4fb0c4f0cc8aa96f28b6cacea2"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"限定 Method 1b 固定窗口。"},{"code":"KOP-SUB","action":"判定同義概念檢索為核心活動。"},{"code":"KOP-PRV","action":"保存定位與雜湊。"}],"limitations":["未提供五個完整查詢式。"]
+}

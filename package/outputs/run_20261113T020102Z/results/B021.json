@@ -1,0 +1,7 @@
+{
+  "event_id":"B021","event_type":"PATENT","task_context":"PHYSICAL_ENGINEERING 目標技術成員資格。","selected_parts":["獨立權利項 1、13、17"],
+  "alternatives":[{"option":"EXCLUDE","selected":true,"reason":"生成模型產生的是 AI model software code 或資料類型 mapping，不是可物理實現工程設計。"},{"option":"INCLUDE","selected":false,"reason":"若生成實體元件、幾何或工程參數才符合；權利項沒有。"},{"option":"BOUNDARY","selected":false,"reason":"即使 input 可含感測或 BCI 資料，生成輸出仍非物理設計。"}],
+  "decision":"EXCLUDE","reason":"獨立權利項 1/13 必要輸出是 additional AI models 的 software code，獨立項 17 是資料欄位 mapping；均不符合 PHYSICAL_ENGINEERING。","rules_applied":["PHYSICAL_ENGINEERING","目標技術必要性判準"],
+  "evidence":[{"result_id":"reads/B021.json","material_id":"M007","source_path":"materials/M007.json","locator":"claims[0]，獨立權利項 1","quote":"a request to generate additional software code for one or more additional artificial intelligence models","material_sha256":"c21122fe83a41c042e640334adda8ad6e388219207d603347cdabd393839374a"},{"result_id":"reads/B021.json","material_id":"M007","source_path":"materials/M007.json","locator":"claims[16]，獨立權利項 17","quote":"a request to produce a mapping between second data types of second data fields of the database and the first data types of the first data fields","material_sha256":"c21122fe83a41c042e640334adda8ad6e388219207d603347cdabd393839374a"}],
+  "actual_kop_actions":[{"code":"KOP-COR","action":"選擇三個獨立權利項並比較其輸出類型。"},{"code":"KOP-SUB","action":"依 PHYSICAL_ENGINEERING 判定非成員。"},{"code":"KOP-PRV","action":"保存引文與雜湊。"}],"limitations":["未提供說明書本文。"]
+}

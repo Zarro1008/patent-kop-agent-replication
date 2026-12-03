@@ -1,0 +1,25 @@
+{
+  "event_id": "B022",
+  "event_type": "FLOW",
+  "material_id": "M011",
+  "task": "判定指定主片段描述之活動是否屬核心 KOP，提出候選碼與適用流程定位",
+  "segmentation_version": "SOURCE-WINDOWS-20261113-v1",
+  "primary_passages": [
+    {
+      "material_id": "M011",
+      "printed_page": 73,
+      "pdf_page_index_zero_based": 74,
+      "line_start_zero_based": 15,
+      "line_end_exclusive": 18,
+      "text": "to it. This means the selection of AI/machine learning patents that are not GenAI. A sample-\nbased test of the accuracy of the BERT classifier delivers the following values: precision = 0.8, \nrecall = 0.9, F1 score = 0.85. "
+    }
+  ],
+  "context_pages": [
+    {
+      "printed_page": 73,
+      "pdf_page_index_zero_based": 74,
+      "text": "Appendices\n\b 73\nPatent classification \nThe fused datasets from the above searches are then transferred to a BERT classifier to increase \naccuracy and to identify patents that are really “generative AI.” This BERT is fine-tuned on this \ntechnology field as a classifier and is then be used to classify the patents according to the \ntechnology field into two classes:\n\t–\nClass 1: patent is GenAI\n\t–\nClass 2: patent is not GenAI\nTo achieve the BERT fine-tuning, we identified a training dataset of patents that can be assigned \nto GenAI (seed patents, label 1) and patents that cannot be assigned to GenAI (negative-seed \npatents, label 2). While the seed patents cover the whole range of GenAI topics, the negative \nseeds are a mixture of patents that are thematically very close to GenAI, but not exactly related \nto it. This means the selection of AI/machine learning patents that are not GenAI. A sample-\nbased test of the accuracy of the BERT classifier delivers the following values: precision = 0.8, \nrecall = 0.9, F1 score = 0.85. \nData collection, patent counting\n\t–\nSimple patent families are counted as a proxy for individual inventions in the report. A \nsimple patent family is a set of patents in various countries in relation to a single invention. \nThe technical content covered is considered to be identical. All patent documents have the \nsame priority date or combination of priority dates. The first publication by a member of a \npatent family counts as the publication year.\n\t–\nMost analysis in the report refers to numbers of patent families. \n\t–\nPatent families generally include only patents and not utility models, without assessing their \nlegal status. \n\t–\nActive patent portfolios: for this type of analysis, only active patent families (as in the \nINPADOC legal status definition) are counted. Active patent families are time-specific (active \nin a certain year) and highly relevant when analyzing a company’s patent strength.\n\t–\nThe origin of the inventor (inventor’s location or residence) is used as a proxy for the source \nof innovations. For patents with multiple inventors, we count the different locations listed \nand count the location for multiple inventors of the same origin once.\nA.2 \nPatent indicators\nPatent applicant/owner\nPatents are filed by an applicant, which can be an organization or a natural person. Applicants \nare not inventors, even if sometimes they are similar. The applicant is in most jurisdictions and \nin most cases published with the patent and remains always the applicant. The applicant is not \nautomatically the owner of a patent at a given time, even if that is often the case. Patents can \nbe transferred or sold, or the applicant itself can be sold as a company in a merger or takeover. \nTherefore the “owner” of a patent might change over time and it is not always published. \nFor proper analysis, to consolidate incorrect spelling and to include merger and acquisition \ninformation in the analysis, the report used the ultimate owner concept in the IFI Claims global \npatent database. The most probable entity was then named as owner. \nPatent family\nA patent family is a collection of patent applications covering the same or similar technical \ncontent and all sharing one or more priority documents. Families are used to count inventions \nand not several patents corresponding to the same subject matter and filed in different \njurisdictions. There are several definitions of patent families, including simple and extended \npatent families (EPO, n.d.; WIPO, 2015), depending on the number of priority documents shared \n(ranging from one to all priority documents). Patent family members are the individual patents \nfiled in those jurisdictions where a patent applicant is seeking patent protection (e.g., WIPO, \nEPO) and all publications in relation to these (patent publications with code types A1, A2, B1 and \n"
+    }
+  ],
+  "unit_instruction": "以 primary_passages 為本件分析單位；context_pages 只供理解脈絡，不把整頁全部活動一併判作本事件"
+}

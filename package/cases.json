@@ -1,0 +1,182 @@
+{
+  "event_order": [
+    {
+      "event_id": "B001",
+      "event_type": "PATENT",
+      "task_file": "cases/B001.json",
+      "material_id": "M002"
+    },
+    {
+      "event_id": "B002",
+      "event_type": "FLOW",
+      "task_file": "cases/B002.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B003",
+      "event_type": "FLOW",
+      "task_file": "cases/B003.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B004",
+      "event_type": "FLOW",
+      "task_file": "cases/B004.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B005",
+      "event_type": "FLOW",
+      "task_file": "cases/B005.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B006",
+      "event_type": "PATENT",
+      "task_file": "cases/B006.json",
+      "material_id": "M013"
+    },
+    {
+      "event_id": "B007",
+      "event_type": "FLOW",
+      "task_file": "cases/B007.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B008",
+      "event_type": "PATENT",
+      "task_file": "cases/B008.json",
+      "material_id": "M012"
+    },
+    {
+      "event_id": "B009",
+      "event_type": "FLOW",
+      "task_file": "cases/B009.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B010",
+      "event_type": "PATENT",
+      "task_file": "cases/B010.json",
+      "material_id": "M004"
+    },
+    {
+      "event_id": "B011",
+      "event_type": "PATENT",
+      "task_file": "cases/B011.json",
+      "material_id": "M016"
+    },
+    {
+      "event_id": "B012",
+      "event_type": "FLOW",
+      "task_file": "cases/B012.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B013",
+      "event_type": "PATENT",
+      "task_file": "cases/B013.json",
+      "material_id": "M005"
+    },
+    {
+      "event_id": "B014",
+      "event_type": "FLOW",
+      "task_file": "cases/B014.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B015",
+      "event_type": "PATENT",
+      "task_file": "cases/B015.json",
+      "material_id": "M015"
+    },
+    {
+      "event_id": "B016",
+      "event_type": "PATENT",
+      "task_file": "cases/B016.json",
+      "material_id": "M006"
+    },
+    {
+      "event_id": "B017",
+      "event_type": "FLOW",
+      "task_file": "cases/B017.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B018",
+      "event_type": "PATENT",
+      "task_file": "cases/B018.json",
+      "material_id": "M008"
+    },
+    {
+      "event_id": "B019",
+      "event_type": "PATENT",
+      "task_file": "cases/B019.json",
+      "material_id": "M001"
+    },
+    {
+      "event_id": "B020",
+      "event_type": "FLOW",
+      "task_file": "cases/B020.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B021",
+      "event_type": "PATENT",
+      "task_file": "cases/B021.json",
+      "material_id": "M007"
+    },
+    {
+      "event_id": "B022",
+      "event_type": "FLOW",
+      "task_file": "cases/B022.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B023",
+      "event_type": "PATENT",
+      "task_file": "cases/B023.json",
+      "material_id": "M003"
+    },
+    {
+      "event_id": "B024",
+      "event_type": "PATENT",
+      "task_file": "cases/B024.json",
+      "material_id": "M010"
+    },
+    {
+      "event_id": "B025",
+      "event_type": "PATENT",
+      "task_file": "cases/B025.json",
+      "material_id": "M009"
+    },
+    {
+      "event_id": "B026",
+      "event_type": "PATENT",
+      "task_file": "cases/B026.json",
+      "material_id": "M014"
+    },
+    {
+      "event_id": "B027",
+      "event_type": "FLOW",
+      "task_file": "cases/B027.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B028",
+      "event_type": "FLOW",
+      "task_file": "cases/B028.json",
+      "material_id": "M011"
+    },
+    {
+      "event_id": "B029",
+      "event_type": "FLOW",
+      "task_file": "cases/B029.json",
+      "material_id": "M011"
+    }
+  ],
+  "counts": {
+    "FLOW": 14,
+    "PATENT": 15
+  }
+}
