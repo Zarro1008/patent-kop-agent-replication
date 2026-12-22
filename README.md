@@ -68,26 +68,4 @@ python tools/verify_hashes.py
 
 如要用於其他技術領域或知識組織任務，可替換 `rules.md`、`cases/` 與 `materials/`，同時更新 `materials/manifest.json` 與 `SHA256SUMS.txt`。
 
-## 已知限制
 
-- 平台未提供確切模型識別碼（執行清冊記為 GPT-5 系列）、平台呼叫識別碼與上層回應識別碼；操作順序依本機識別碼與時間戳記建立，平台亦未提供完整對話逐字稿。
-- `runner.py followup` 將檢核回傳之建立時間寫入 `feedback_received_utc`，可說明檢核先於後續行動，但不能單獨證明模型讀取了回饋內容。
-- `audit/` 之 `EVIDENCED` 標記由同一代理依本批紀錄產生，只表示紀錄中有對應項目，不等同研究者之代理資格裁決，也不表示判斷正確；資料充分性自檢以所列不同代碼數計算。
-- `rules.md` 之 P1（文件／家族識別與書目正規化）與 P2（多途徑檢索）次序，與論文第四章表4-2（P1 多途徑檢索、P2 書目正規化）相反；流程事件之分析定位不宜與第四章直接比對。
-- 模型生成具變異性；即使使用相同提示詞與材料，重新執行亦不保證產生相同結果。
-
-## 材料來源與授權
-
-- `materials/M011.pdf`（未納入）：WIPO (2024). *Generative Artificial Intelligence: Patent Landscape Report*. https://doi.org/10.34667/tind.49740 ，可由該 DOI 取得。
-- 其餘 15 件專利材料（未納入）：已公告專利文件之書目、摘要、權利項與分類欄位，取自 2026-07-15 保存之第三方詳目擷取；公告號列於 `materials/manifest.json`。
-- 本儲存庫自行撰寫之程式與文件之授權條款：**［待研究者選定］**。
-
-## 引用
-
-請引用論文本身，見 `CITATION.cff`。
-
----
-
-## English summary
-
-Replication package for Section 1 of Chapter 5 and Appendix E of the doctoral dissertation *A Study on the Application of Agentic Artificial Intelligence in Patent Knowledge Organizing Processes*. It contains the blinded execution package (launch instruction, agent prompt, judgment rules, 29 neutral-ID tasks, source-material identifiers and hashes; the patent materials, the WIPO report copy and the agent read outputs are not included), the programs the agent created, and the complete records of run `run_20261113T020102Z` (tool-call log, drafts, checker feedback, follow-up actions, results, sealed manifests, per-event audit). Outputs are *candidate* judgments, not the researcher's formal coding, and make no accuracy, reliability or superiority claims. Run `python tools/verify_hashes.py` to check integrity; withheld materials are reported as `[WITHHELD]`, and two documented differences are expected (a redacted local path in `START_HERE.txt`, and one log line appended after sealing).
